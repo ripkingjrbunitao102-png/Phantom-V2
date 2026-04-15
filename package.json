@@ -1,0 +1,11 @@
+{
+  "name": "phantom-v2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "@discordjs/voice": "^0.17.4",
+    "discord-player": "^6.6.9",
+    "@discord-player/extractor": "^4.17.5"
+  }
+}
